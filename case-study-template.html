@@ -68,9 +68,25 @@
       content="black-translucent"
     />
     <!-- Custom Browser Color End -->
+    <style>
+      .case-study .content {
+        max-width: 1280px;
+        margin-inline: auto;
+        padding-left: 0;
+      }
+
+      @media (min-width: 992px) {
+        .case-study .header {
+          right: auto;
+          left: 50%;
+          width: min(100%, 1280px);
+          transform: translateX(-50%);
+        }
+      }
+    </style>
   </head>
 
-  <body>
+  <body class="case-study">
     <!-- Loader Start -->
     <div id="loader" class="loader">
       <div id="loaderContent" class="loader__content">
@@ -123,27 +139,12 @@
 
       <!-- Header Controls Start -->
       <div class="header__controls d-flex justify-content-end">
-        <a
-          href="index.html#portfolio"
-          class="header__switcher btn"
-          aria-label="Danh sách dự án tiếng Anh" title="Danh sách dự án tiếng Anh"
-        >
-          <span class="trigger__caption">EN</span>
-        </a>
         <button
           id="color-switcher"
           class="color-switcher header__switcher btn"
           type="button"
           aria-label="Đổi chế độ sáng/tối"
         ></button>
-        <a
-          id="notify-trigger"
-          class="header__trigger btn"
-          href="mailto:lehuuphuc.ht2016@gmail.com?subject=Tin%20nhắn%20từ%20website"
-        >
-          <span class="trigger__caption">Liên Hệ Ngay</span>
-          <i class="ph-bold ph-chat-dots"></i>
-        </a>
       </div>
       <!-- Header Controls End -->
     </header>
@@ -325,7 +326,7 @@
             <h2 id="ket-qua-title" class="h2__title animate-in-up">Kết quả sau 3 tháng</h2>
           </div>
           <div class="content__block">
-            <p class="about-descr__text animate-in-up">
+            <p class="about-descr__text col-lg-8 animate-in-up">
               Theo số liệu trong portfolio, sau hội nghị và các hoạt động marketing tiếp theo,
               mạng lưới phân phối khu vực tăng thêm 30 đối tác và doanh số khu vực tăng 40% trong 3 tháng.
             </p>
@@ -340,86 +341,6 @@
         </section>
       </article>
     </main>
-
-    <!-- Avatar Side Block Start -->
-    <div id="avatar" class="avatar">
-      <div
-        class="avatar__container d-flex flex-column justify-content-lg-between"
-      >
-        <!-- image and logo -->
-        <div class="avatar__block">
-          <div
-            class="avatar__logo d-flex justify-content-center align-items-center"
-          >
-            <div class="logo__caption">
-              <p>Lê Hữu Phúc</p>
-            </div>
-          </div>
-          <div class="avatar__image">
-            <img
-              id="avatar-img"
-              src="attached_assets/profife_1759309704650.png"
-              alt="Le Huu Phuc - Portfolio Avatar"
-            />
-          </div>
-        </div>
-        <!-- data caption #1 -->
-        <div class="avatar__block">
-          <h6>
-            <small class="top">Lĩnh vực:</small>
-            Chiến lược Marketing, Xây dựng Thương hiệu <br />& Phân phối
-          </h6>
-        </div>
-        <!-- data caption #2 -->
-        <div class="avatar__block">
-          <h6>
-            <small class="top">Địa điểm:</small>
-            Hà Nội, Việt Nam
-          </h6>
-        </div>
-        <!-- socials and CTA button -->
-        <div class="avatar__block">
-          <div class="avatar__socials">
-            <ul class="socials-square d-flex justify-content-between">
-              <li class="socials-square__item">
-                <a
-                  class="socials-square__link btn"
-                  href="https://www.instagram.com/dabobby.98/"
-                  target="_blank"
-                  ><i class="ph-bold ph-instagram-logo"></i
-                ></a>
-              </li>
-              <li class="socials-square__item">
-                <a
-                  class="socials-square__link btn"
-                  href="https://www.linkedin.com/in/le-huu-phuc-1388b4195/"
-                  target="_blank"
-                  ><i class="ph-bold ph-linkedin-logo"></i
-                ></a>
-              </li>
-              <li class="socials-square__item">
-                <a
-                  class="socials-square__link btn"
-                  href="https://www.facebook.com/coral.phuc/?locale=vi_VN"
-                  target="_blank"
-                  ><i class="ph-bold ph-facebook-logo"></i
-                ></a>
-              </li>
-            </ul>
-          </div>
-          <div class="avatar__btnholder" style="display: none;">
-            <a
-              class="btn btn-default btn-fullwidth btn-hover btn-hover-accent"
-              href="index-vi.html#contact"
-              target="_blank"
-            >
-              <span class="btn-caption">Liên Hệ Ngay!</span>
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-    <!-- Avatar Side Block End -->
 
     <!-- Root element of PhotoSwipe. Must have class pswp. -->
     <div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
