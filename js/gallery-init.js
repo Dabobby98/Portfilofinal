@@ -23,7 +23,7 @@ var initPhotoSwipeFromDOM = function(gallerySelector) {
             figureEl = thumbElements[i]; // <figure> element
 
             // include only element nodes
-            if(figureEl.nodeType !== 1) {
+            if(figureEl.nodeType !== 1 || !figureEl.firstElementChild?.hasAttribute("data-size")) {
                 continue;
             }
 
@@ -65,6 +65,11 @@ var initPhotoSwipeFromDOM = function(gallerySelector) {
     // triggers when user clicks on thumbnail
     var onThumbnailsClick = function(e) {
         e = e || window.event;
+        // Ordinary links in a caption should keep their navigation.
+        if (e.target.closest('a[href]:not([data-size])')) {
+            return;
+        }
+
         e.preventDefault ? e.preventDefault() : e.returnValue = false;
 
         var eTarget = e.target || e.srcElement;
@@ -87,7 +92,7 @@ var initPhotoSwipeFromDOM = function(gallerySelector) {
             index;
 
         for (var i = 0; i < numChildNodes; i++) {
-            if(childNodes[i].nodeType !== 1) {
+            if(childNodes[i].nodeType !== 1 || !childNodes[i].firstElementChild?.hasAttribute("data-size")) {
                 continue;
             }
 
