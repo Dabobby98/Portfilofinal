@@ -3503,6 +3503,13 @@ form textarea:required:valid {
   background-color: var(--base);
   color: var(--t-bright);
 }
+.gallery__descr .gallery__photo-note {
+  height: auto;
+  min-height: 3.4rem;
+  padding-block: 0.6rem;
+  line-height: 1.3;
+}
+
 .gallery__descr .rounded-tag.opposite {
   background-color: var(--base-opp);
   color: var(--t-opp-bright);
