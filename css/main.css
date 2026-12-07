@@ -3434,12 +3434,20 @@ form textarea:required:valid {
   opacity: 0;
 }
 
-.gallery__project-title {
+.gallery__project-label {
   position: absolute;
   z-index: 1;
   top: clamp(1.2rem, 2vw, 2rem);
   left: clamp(1.2rem, 2vw, 2rem);
   max-width: calc(100% - 4rem);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.4rem;
+}
+
+.gallery__project-title,
+.gallery__project-action {
   padding: 0.55rem 1rem;
   border: 1px solid var(--stroke-elements);
   border-radius: var(--_radius-s);
@@ -3449,6 +3457,19 @@ form textarea:required:valid {
   font-weight: 700;
   line-height: 1.3;
   overflow-wrap: anywhere;
+}
+
+.gallery__project-action {
+  font-size: 1.2rem;
+}
+
+.gallery__link:hover .gallery__project-action,
+.gallery__link:focus-visible .gallery__project-action {
+  text-decoration: underline;
+}
+
+.gallery__link--square {
+  aspect-ratio: 1;
 }
 
 .gallery__descr {
